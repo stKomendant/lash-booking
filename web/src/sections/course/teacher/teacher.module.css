@@ -1,23 +1,23 @@
-.teacher_container{
+.section{
     background-color:rgb(228, 214, 193);
     padding-block: 15px;
 }
 
-.teacher_description{
+.content{
     display: flex;
     flex-direction: column;
     justify-content: center;
     align-items: center;
 }
 
-.teacher{
+.text{
     display: flex;
     flex-direction: column;
     justify-content: center;
     align-items: center;
 }
 
-.teacher_logo{
+.avatar{
     position: relative;
     background-color: var(--color-bg);
     display: flex;
@@ -30,12 +30,12 @@
     margin: 10px;
 }
 
-.your_teacher{
+.title{
     font-size: 30px;
     margin: 7px 0px 20px;
 }
 
-.about_teacher{
+.description{
     font-size: 15px;
     text-align: center;
     color: rgb(89, 89, 89);

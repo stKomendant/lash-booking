@@ -2,17 +2,17 @@ import s from "./teacher.module.css"
 
 const Teacher = () => {
     return(
-        <div className={s.teacher_container}>
-        <section className="container">
-            <div className={s.teacher_description}>
-            <h2 className={s.teacher_logo}>K</h2>
-            <div className={s.teacher}>
-                <h2 className={s.your_teacher}>Your teacher, Katrin</h2>
-                <p className={s.about_teacher}>[A few sentences about Katrin: how long she has been a lash artist, how many sets she has done, why she teaches.]</p>
+        <section className={s.section}>
+        <div className="container">
+            <div className={s.content}>
+            <div className={s.avatar}>K</div>
+            <div className={s.text}>
+                <h2 className={s.title}>Your teacher, Katrin</h2>
+                <p className={s.description}>[A few sentences about Katrin: how long she has been a lash artist, how many sets she has done, why she teaches.]</p>
             </div>
             </div>
-        </section>
         </div>
+        </section>
     )
 }
 
