@@ -11,7 +11,7 @@ return(
 
      <ol className={s.list_programme}>
       {programmeData.map((data) =>
-       <li className={s.item_programme} id={data.id}>
+       <li className={s.item_programme} key={data.id}>
         <p className={s.programe_description}>{data.logo}</p>
         <p className={s.programe_descriptiond}>{data.discription}</p>
        </li>
